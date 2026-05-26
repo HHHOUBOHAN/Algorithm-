@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "题解/283. 移动零.md",
+                "file": "配置相关问题/GitHub 兼容图片.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "283. 移动零"
+              "title": "GitHub 兼容图片"
             }
           }
         ]
@@ -196,36 +196,38 @@
   },
   "active": "b286b3ad9aad0def",
   "lastOpenFiles": [
-    "想法/obsidian配置这个GitHub仓库.md",
+    "配置相关问题/obsidian配置GitHub仓库.md",
+    "配置相关问题/GitHub 兼容图片.md",
+    "README.md",
+    "images/Pasted image 20260526180950.png",
+    "images",
+    "题解/283. 移动零.md",
     "《数据结构》课件【目录版】/《数据结构篇》第 4 章 栈和 stack.pdf",
-    "想法",
+    "配置相关问题",
     "题解/20. 有效的括号.md",
     "题解/B3614 【模板】栈.md",
-    "想法/加速输入输出.md",
+    "配置相关问题/加速输入输出.md",
     "《数据结构》课件【目录版】/《数据结构篇》第 1 章 数据结构、算法与STL.pdf",
     "《数据结构》课件【目录版】/《数据结构篇》第 0 章 课程说明.pdf",
-    "Pasted image 20260525212727.png",
+    "images/Pasted image 20260525212727.png",
     "《数据结构》课件【目录版】/《数据结构篇》第 5 章 队列和 queue.pdf",
     "《数据结构》课件【目录版】/《数据结构篇》第 8 章 堆和 priority_queue.pdf",
     "《数据结构》课件【目录版】/《数据结构篇》第 11 章 排序.pdf",
     "《数据结构》课件【目录版】/《数据结构篇》第 10 章 哈希表和 unordered_set 与 unordered_map.pdf",
-    "题解/283. 移动零.md",
     "题解/88. 合并两个有序数组.md",
     "题解/75. 颜色分类.md",
     "《数据结构》课件【目录版】/《数据结构篇》第 2 章 顺序表和 vector.pdf",
     "题解/B3630 排队顺序.md",
     "题解/P1996 约瑟夫问题.md",
-    "Pasted image 20260524131601.png",
-    "Pasted image 20260524130311.png",
+    "images/Pasted image 20260524131601.png",
+    "images/Pasted image 20260524130311.png",
     "题解/B3631 单向链表.md",
-    "题库/2.《算法竞赛-数据结构&算法与STL》题目清单.pdf",
-    "Pasted image 20260523192240.png",
-    "Pasted image 20260523121243.png",
-    "Pasted image 20260523094411.png",
-    "Pasted image 20260519203329.png",
-    "Pasted image 20260518203220.png",
-    "Pasted image 20260518194342.png",
-    "Pasted image 20260518104747.png",
+    "images/Pasted image 20260523192240.png",
+    "images/Pasted image 20260523121243.png",
+    "images/Pasted image 20260523094411.png",
+    "images/Pasted image 20260519203329.png",
+    "images/Pasted image 20260518203220.png",
+    "images/Pasted image 20260518194342.png",
     "欢迎.md"
   ]
 }
