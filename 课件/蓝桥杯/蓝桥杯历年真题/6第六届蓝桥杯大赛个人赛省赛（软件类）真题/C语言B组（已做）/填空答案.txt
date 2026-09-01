@@ -1,0 +1,7 @@
+第一题：52488
+第二题：2017-08-05
+第三题：1085
+第四题://不会(width-2-strlen(buf))/2,"",buf,width-2-strlen(buf)-(width-2-strlen(buf))/2,""
+第五题：{t=x[k]; x[k]=x[i]; x[i]=t;}
+第六题：16
+第七题：3598180

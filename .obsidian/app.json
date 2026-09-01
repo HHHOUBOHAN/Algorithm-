@@ -1,5 +1,7 @@
 {
   "attachmentFolderPath": "images",
   "useMarkdownLinks": true,
-  "newLinkFormat": "absolute"
+  "newLinkFormat": "absolute",
+  "alwaysUpdateLinks": true,
+  "showUnsupportedFiles": true
 }
