@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "题解/C++/未命名.md",
+                "file": "题解/C++/git插件提交教程.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "未命名"
+              "title": "git插件提交教程"
             }
           }
         ]
@@ -96,7 +96,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "题解/C++/未命名.md",
+                "file": "题解/C++/git插件提交教程.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -115,7 +115,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "题解/C++/未命名.md",
+                "file": "题解/C++/git插件提交教程.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -158,7 +158,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "题解/C++/未命名.md",
+                "file": "题解/C++/git插件提交教程.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -199,7 +199,7 @@
   "active": "b312dc00fc8e37c2",
   "lastOpenFiles": [
     "README.md",
-    "题解/C++/未命名.md",
+    "题解/C++/git插件提交教程.md",
     "题解/P1996 约瑟夫问题.md",
     "题解/B3614 【模板】栈.md",
     "题解/P4387 【深基15.习9】验证栈序列.md",
